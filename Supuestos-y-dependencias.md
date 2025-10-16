@@ -1,11 +1,5 @@
 # 🛡️ Supuestos y Dependencias - LicitAgil
 
-## 📋 Resumen
-
-Este documento describe las **condiciones asumidas durante el desarrollo** y los **factores externos** que influyen en el proyecto LicitAgil, según los requerimientos de la Entrega 1.
-
----
-
 ## 🎯 Supuestos del Desarrollo (MVP)
 
 ### **Supuestos de Funcionalidad**
