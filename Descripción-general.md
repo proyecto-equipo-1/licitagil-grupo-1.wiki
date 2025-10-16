@@ -4,7 +4,7 @@ Actualmente, cada departamento redacta las licitaciones por su cuenta y las env�
 Las propuestas de los postulantes llegan en distintos formatos y calidades, dificultando la evaluación y exponiendo al proceso a errores. A su vez, la falta de herramientas de búsqueda, un menú central y estadísticas operativas impide contar con información oportuna para la toma de decisiones.
 
 
-# Objetivo
+### **Objetivo**
 
 El objetivo de este proyecto es proveer una solución que centralice y estandarice el ciclo de vida de las licitaciones internas.
 Para ello, se desarrollará LicitAgil, una aplicación web que permitirá a los departamentos solicitantes cargar sus licitaciones en formato PDF, realizar validaciones automáticas de requisitos mínimos y gestionar una doble aprobación (Departamento y Adquisiciones).
