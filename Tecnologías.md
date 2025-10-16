@@ -1,6 +1,5 @@
 # Listado de tecnologías:
 
----------
 
 # Backend
 
