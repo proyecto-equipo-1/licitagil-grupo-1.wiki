@@ -6,7 +6,7 @@ Este documento describe las **condiciones asumidas durante el desarrollo** y los
 
 ---
 
-## 🎯 Supuestos del Desarrollo
+## 🎯 Supuestos del Desarrollo (MVP)
 
 ### **Supuestos de Funcionalidad**
 - **Sin autenticación**: Sistema de acceso público sin login
@@ -57,34 +57,3 @@ Este documento describe las **condiciones asumidas durante el desarrollo** y los
 - Sin sistema de backup automatizado
 - Storage local (no cloud)
 - Sin logs de auditoría
-
----
-
-## 🔄 Factores Externos
-
-### **Académicos**
-- **Fecha fija**: Entrega según calendario académico
-- **Equipo de 3 personas**: Disponibilidad y coordinación
-- **Presentación**: Máximo 25 minutos de demo
-- **Evaluación grupal**: Nota única para todo el equipo
-
-### **Tecnológicos**
-- **Entorno de evaluación**: Debe soportar Docker y Node.js
-- **Compatibilidad**: Funcionalidad depende del navegador del evaluador
-- **Red institucional**: Acceso a puertos 3000, 5173, 5432
-
----
-
-## 📋 Plan de Contingencia
-
-### **Mitigaciones**
-- **Video de demo**: Backup en caso de fallas técnicas
-- **Documentación completa**: README y Wiki detallados
-- **Tests automatizados**: Validación previa con Cypress
-- **Setup alternativo**: Instalación nativa si Docker falla
-
-### **Verificaciones Pre-Demo**
-- ✅ Entorno limpio funcionando
-- ✅ Tests pasando al 100%
-- ✅ Acceso a repositorio y JIRA
-- ✅ Datos de prueba preparados
