@@ -68,10 +68,6 @@
 | | [`16-boton-eliminar-no-encontrado.png`](https://github.com/proyecto-equipo-1/licitagil-grupo-1/blob/develop/docs/Screenshots%20test/16-boton-eliminar-no-encontrado.png) | Proceso eliminación |
 | | [`17-listado-para-verificar-eliminacion.png`](https://github.com/proyecto-equipo-1/licitagil-grupo-1/blob/develop/docs/Screenshots%20test/17-listado-para-verificar-eliminacion.png) | Verificación final |
 
-### **Documentación Visual**:
-- 📄 **[Evidencias Visuales](https://github.com/proyecto-equipo-1/licitagil-grupo-1/blob/develop/docs/evidencias-visuales.md)** - Guía completa de evidencias
-- 📄 **[Flujo Testing Visual](https://github.com/proyecto-equipo-1/licitagil-grupo-1/blob/develop/docs/flujo-testing-visual.md)** - Resumen visual paso a paso
-
 ---
 
 ## 🔧 Configuración de Pruebas
